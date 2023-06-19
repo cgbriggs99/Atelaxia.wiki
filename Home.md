@@ -1,1 +1,1 @@
-Welcome to the special-train wiki!
+Welcome to the Atelaxia wiki!
