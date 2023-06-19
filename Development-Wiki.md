@@ -1,0 +1,1 @@
+# These wiki pages will be directed towards the development team rather than towards lore.
