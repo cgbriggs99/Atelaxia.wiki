@@ -1,1 +1,1 @@
-![Map of Atelaxia](https://github.com/cgbriggs99/Atelaxia/Atelaxia-map.png)
+![Map of Atelaxia](https://github.com/cgbriggs99/Atelaxia/latest/Atelaxia-map.png)
